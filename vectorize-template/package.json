@@ -1,0 +1,27 @@
+{
+	"name": "vectorize-template",
+	"description": "Semantic search with Workers AI embeddings stored in a Vectorize index.",
+	"cloudflare": {
+		"label": "Vectorize Semantic Search",
+		"products": [
+			"Workers",
+			"Vectorize",
+			"Workers AI"
+		],
+		"categories": [
+			"ai"
+		],
+		"docs_url": "https://developers.cloudflare.com/vectorize/"
+	},
+	"devDependencies": {
+		"typescript": "5.9.3",
+		"wrangler": "4.88.0"
+	},
+	"private": true,
+	"scripts": {
+		"cf-typegen": "wrangler types",
+		"check": "tsc && wrangler deploy --dry-run",
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev"
+	}
+}

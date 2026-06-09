@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "vectorize-template",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-10-08",
+	"observability": {
+		"enabled": true
+	},
+	"upload_source_maps": true,
+	"vectorize": [
+		{
+			"binding": "VECTORIZE",
+			"index_name": "vectorize-template-index"
+		}
+	],
+	"ai": {
+		"binding": "AI"
+	}
+}
