@@ -1,0 +1,31 @@
+{
+	"name": "sandboxes-template",
+	"description": "Run untrusted code in an isolated sandbox from a Worker using the Sandbox SDK.",
+	"cloudflare": {
+		"label": "Sandboxes Starter",
+		"products": [
+			"Workers",
+			"Sandboxes",
+			"Durable Objects"
+		],
+		"categories": [
+			"ai"
+		],
+		"docs_url": "https://developers.cloudflare.com/sandbox/"
+	},
+	"dependencies": {
+		"@cloudflare/sandbox": "0.12.0"
+	},
+	"devDependencies": {
+		"@types/node": "24.10.1",
+		"typescript": "5.9.3",
+		"wrangler": "4.88.0"
+	},
+	"private": true,
+	"scripts": {
+		"cf-typegen": "wrangler types",
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev"
+	}
+}
